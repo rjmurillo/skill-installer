@@ -35,12 +35,12 @@ classifiers = [
     "Typing :: Typed"
 ]
 dependencies = [
-    "typer[all]>=0.24.1",
+    "typer[all]>=0.29.1",
     "rich>=15.0.0",
-    "pyyaml>=6.0.3",
-    "gitpython>=3.1.46",
-    "pydantic>=2.13.1",
-    "textual>=8.2.3"
+    "pyyaml>=6.0.5",
+    "gitpython>=3.2.1",
+    "pydantic>=2.14.4",
+    "textual>=8.2.8"
 ]
 
 [project.optional-dependencies]
